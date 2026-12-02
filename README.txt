@@ -1,6 +1,24 @@
-YJH Security Portfolio / 공개 전 검토용
-1. ZIP 전체 압축을 해제한 후 index.html을 더블클릭합니다.
-2. 공개할 내용을 검토합니다. 이름, 이메일, 전화번호, 상세 거주지, 팀원 원본 증거는 포함하지 않았습니다.
-3. Velog 게시물 주소는 아직 확인되지 않아 링크를 넣지 않았습니다. 확인 후 Labs 또는 Links에 추가합니다.
-4. GitHub Pages로 배포하려면 별도의 portfolio 저장소를 만들고 index.html, style.css, script.js, assets 폴더를 루트에 업로드합니다. Settings > Pages에서 배포 설정을 확인합니다. 실제 공개 전 권한 및 민감정보를 재검토하세요.
-5. SecureOps 팀 저장소는 수정하지 않았습니다. 이미지와 수치는 기존 공개용 Velog 자료 기준입니다. 프로젝트 검증 범위는 GitHub의 최종 현황 문서와 구분해서 확인하세요.
+YJH Security Portfolio
+======================
+
+보안 엔지니어 / 클라우드 보안 분야를 목표로 한 개인 포트폴리오입니다.
+Linux 보안과 네트워크 아키텍처, 보안 운영 자동화 프로젝트 및 기술 실습을 정리합니다.
+
+Live website: https://yjh-secure.github.io/portfolio/
+SecureOps case study: https://yjh-secure.github.io/portfolio/secureops.html
+
+구성
+- index.html: 대표 프로젝트, 개인 기여, 기술 실습, 기술 활용 경험, 자기소개 및 교육
+- secureops.html: SecureOps의 설계, 정책 근거, 검증 범위와 회고
+- style.css / script.js: 반응형 스타일과 모바일 메뉴
+- assets/: 공개용 프로젝트 및 기술 실습 이미지
+
+운영
+GitHub Pages는 main 브랜치의 /(root)에서 배포합니다. 수정 후 Actions에서 배포 상태를 확인합니다.
+로컬 확인은 정적 파일을 브라우저로 열거나 로컬 정적 서버에서 실행할 수 있습니다.
+
+콘텐츠 기준
+팀 성과와 개인 기여, 설계와 실제 검증, 완료와 미완료를 구분합니다.
+SecureOps의 기준 문서: https://github.com/YJH-secure/SecureOps/blob/main/docs/final-project-status-20261201.md
+포트폴리오 변경은 이 개인 저장소에서만 관리합니다.
+비공개 증거, 인증정보 및 불필요한 개인정보는 게시하지 않습니다.
