@@ -8,9 +8,9 @@ Live website: https://yjh-secure.github.io/portfolio/
 SecureOps case study: https://yjh-secure.github.io/portfolio/secureops.html
 
 구성
-- index.html: 대표 프로젝트, 개인 기여, 기술 실습, 기술 활용 경험, 자기소개 및 교육
+- index.html: 개인 소개(Home), 자기소개·교육, 프로젝트 카드·개인 기여, 기술 실습·기술 활용 경험, 블로그 및 링크
 - secureops.html: SecureOps의 설계, 정책 근거, 검증 범위와 회고
-- style.css / script.js: 반응형 스타일과 모바일 메뉴
+- style.css / script.js: 반응형 스타일, 모바일 메뉴, 일시정지·재생 및 모션 감소 설정을 지원하는 직무 소개 애니메이션
 - assets/: 공개용 프로젝트 및 기술 실습 이미지
 
 운영
