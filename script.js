@@ -6,7 +6,7 @@ if(button&&nav){
   button.addEventListener('click',()=>setOpen(button.getAttribute('aria-expanded')!=='true'));
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){setOpen(false);button.focus();}});
-  const desktop=window.matchMedia('(min-width:981px)');
+  const desktop=window.matchMedia(document.body.classList.contains('consultant-home')?'(min-width:1101px)':'(min-width:981px)');
   if(desktop.addEventListener)desktop.addEventListener('change',e=>{if(e.matches)setOpen(false);});
 }
 
@@ -15,7 +15,7 @@ if(button&&nav){
  const target=document.getElementById('role-current'), control=document.getElementById('role-control');
  if(!target||!control)return;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
- const roles=['보안 엔지니어','클라우드 보안 엔지니어','보안 아키텍처 설계'];
+ const roles=['보안 컨설턴트','Penetration Tester','Security Consultant','보안 컨설턴트'];
  let timer=0, index=0, count=Array.from(roles[0]).length, phase='hold', running=false, finished=false;
  const clear=()=>{window.clearTimeout(timer);};
  const label=()=>{control.textContent=finished?'애니메이션 다시 재생':running?'애니메이션 일시정지':'애니메이션 재생';};

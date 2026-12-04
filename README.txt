@@ -1,14 +1,14 @@
 YJH Security Portfolio
 ======================
 
-보안 엔지니어 / 클라우드 보안 분야를 목표로 한 개인 포트폴리오입니다.
-Linux 보안과 네트워크 아키텍처, 보안 운영 자동화 프로젝트 및 기술 실습을 정리합니다.
+기술 보안 컨설턴트(모의해킹) 신입 취업을 목표로 한 개인 포트폴리오입니다.
+웹 위험 분석, 시스템·네트워크 보안, 취약점 진단 및 평가 프로젝트와 기술 실습을 정리합니다.
 
 Live website: https://yjh-secure.github.io/portfolio/
 SecureOps case study: https://yjh-secure.github.io/portfolio/secureops.html
 
 구성
-- index.html: 개인 소개(Home), 자기소개·교육, 프로젝트 카드·개인 기여, 기술 실습·기술 활용 경험, 블로그 및 링크
+- index.html: 개인 소개(Home), 자기소개·교육, 프로젝트 카드·개인 기여, 공개 분석 보고서 요약, 기술 실습·기술 활용 경험, 블로그 및 링크
 - secureops.html: SecureOps의 설계, 정책 근거, 검증 범위와 회고
 - style.css / script.js: 반응형 스타일, 모바일 메뉴, 일시정지·재생 및 모션 감소 설정을 지원하는 직무 소개 애니메이션
 - assets/: 공개용 프로젝트 및 기술 실습 이미지
