@@ -30,3 +30,29 @@ if(button&&nav){
  control.addEventListener('click',()=>{if(motion.matches)return;if(finished){start();return;}running=!running;target.classList.toggle('typing',running);label();if(running)schedule(100);else clear();});
  if(motion.addEventListener)motion.addEventListener('change',applyMotion);applyMotion();
 })();
+
+
+// Technical Labs lightbox. Image links remain usable without dialog support or JS.
+(()=>{
+ const modal=document.getElementById('lab-lightbox');
+ if(!modal||typeof modal.showModal!=='function')return;
+ const photo=modal.querySelector('.lab-lightbox-image');
+ const title=modal.querySelector('#lab-lightbox-title');
+ const close=modal.querySelector('.lab-lightbox-close');
+ if(!photo||!title||!close)return;
+ let opener=null;
+ document.querySelectorAll('#labs .lab-zoom').forEach(link=>{
+  link.addEventListener('click',event=>{
+   if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+   const thumb=link.querySelector('img');
+   const heading=link.closest('.lab-card')?.querySelector('h3');
+   if(!thumb||!heading||modal.open)return;
+   photo.src=link.href;photo.alt=thumb.alt;title.textContent=heading.textContent;
+   try{modal.showModal();}catch(error){photo.removeAttribute('src');return;}
+   event.preventDefault();opener=link;close.focus();
+  });
+ });
+ close.addEventListener('click',()=>modal.close());
+ modal.addEventListener('click',event=>{if(event.target===modal){const r=modal.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)modal.close();}});
+ modal.addEventListener('close',()=>{photo.removeAttribute('src');photo.alt='';if(opener){opener.focus();opener=null;}});
+})();
