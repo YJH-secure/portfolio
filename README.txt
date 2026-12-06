@@ -11,7 +11,10 @@ Velog: https://velog.io/@sunsuhak2020/posts
 - index.html: 개인 소개, 교육 이력, 프로젝트, 기술 실습, 기술 활용 경험 및 블로그.
 - secureops.html: 프로젝트 배경, 구성, 역할, 개인 기여, 문제 해결, 팀 성과와 검증 범위.
 - assets/: 공개용 프로젝트·실습 이미지 및 본인이 제공한 프로필 사진.
-- style.css / script.js: 이전 디자인의 보존 파일. 현재 두 HTML은 자체 스타일을 사용합니다.
+- theme/personal.css: Start Bootstrap Personal v1.0.1 공식 배포 CSS (Bootstrap 5.2.3 포함).
+- theme/LICENSE-StartBootstrap.txt 및 theme/LICENSE-Bootstrap.txt: MIT 라이선스 원문.
+- style.css / script.js: 이전 디자인 보존 파일. 현재 HTML은 Personal CSS와 자체 보완 스타일 사용.
+- 원본: https://github.com/StartBootstrap/startbootstrap-personal (MIT). 프로필, 메뉴, 문구와 프로젝트 섹션은 개인 포트폴리오 용도로 수정.
 
 운영
 GitHub Pages는 main 브랜치의 /(root)에서 배포합니다.
