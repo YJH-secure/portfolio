@@ -10,7 +10,7 @@ SecureOps case study: https://yjh-secure.github.io/portfolio/secureops.html
 구성
 - index.html: 개인 소개(Home), 자기소개·교육, 프로젝트 카드·개인 기여, 4개 분야별 모의 컨설팅 보고서 계획 및 기존 WebLab 공개 분석 요약, 기술 실습·기술 활용 경험, 블로그 및 링크
 - secureops.html: SecureOps의 설계, 정책 근거, 검증 범위와 회고
-- style.css / script.js: 반응형 스타일, 모바일 메뉴, 일시정지·재생 및 모션 감소 설정을 지원하는 직무 소개 애니메이션
+- style.css / script.js: 반응형 스타일, 모바일 메뉴, 일시정지·재생 및 모션 감소 설정을 지원하는 직무 소개 애니메이션, 기술 실습 이미지 확대 열람(공개용 이미지, JavaScript 미지원 시 직접 이미지 링크)
 - assets/: 공개용 프로젝트 및 기술 실습 이미지
 
 운영
